@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -69,34 +68,78 @@
             font-weight: 600;
         }
 
-        .download {
-            display: inline-block;
-            background: transparent;
-            padding: 0;
-            border: none;
-            text-decoration: none;
-            margin: 20px 0;
-            transition: transform 0.2s ease, opacity 0.2s ease;
-            }
+        /* Shared Download Button */
 
-        .download img {
-            display: block;
-            width: 200px;
-            height: auto;
-            }
+        .download {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 280px;
+            max-width: 100%;
+            height: 64px;
+
+            background: #172b4d;
+            color: white;
+
+            border: none;
+            border-radius: 12px;
+
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 600;
+
+            margin: 20px 0;
+
+            transition:
+                background 0.2s ease,
+                transform 0.2s ease;
+        }
 
         .download:hover {
-        transform: scale(1.05);
-        opacity: 0.9;
+            background: #285aa0;
+            transform: translateY(-2px);
         }
 
         .download:active {
-        transform: scale(0.98);
+            transform: scale(0.98);
         }
-        
+
+        .download:focus-visible {
+            outline: 3px solid #5278a5;
+            outline-offset: 4px;
+        }
+        .download-apple {
+         background: transparent;
+        }
+
+       .app-store-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 20px 0;
+}
+
+.app-store-container img {
+    display: block;
+    width: 200px;
+    height: auto;
+}
+        /* Apple App Store Badge */
+
+        .app-store-badge {
+            display: block;
+            width: 156px;
+            max-width: 90%;
+            height: auto;
+            object-fit: contain;
+        }
+
         .features {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            grid-template-columns:
+                repeat(auto-fit, minmax(min(230px, 100%), 1fr));
             gap: 16px;
         }
 
@@ -130,6 +173,21 @@
             font-size: 14px;
             color: #64748b;
         }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 16px;
+            }
+
+            .story {
+                padding: 24px;
+            }
+
+            .subtitle {
+                font-size: 20px;
+            }
+        }
+
     </style>
 </head>
 
@@ -155,17 +213,14 @@
             enjoy the satisfaction of solving a puzzle.
         </p>
 
-        <a class="download"
-   href="https://apps.apple.com/app/id6689494597"
-   target="_blank"
-   rel="noopener noreferrer">
+        <!-- App Store Download Button -->
 
-        <img
-        src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
-        alt="Download on the App Store"
-        class="app-store-badge">
-
-        </a>
+       <div class="app-store-container">
+         <a href="https://apps.apple.com/app/id6689494597">
+           <img  src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
+             alt="Download on the App Store">
+         </a>
+       </div>
 
         <p>Free to download · iPhone &amp; iPad</p>
 
@@ -240,9 +295,15 @@
             A moment just for you.
         </p>
 
+        <!-- Play Button -->
+
         <a class="download"
-           href="https://apps.apple.com/app/id6689494597">
+           href="https://apps.apple.com/app/id6689494597"
+           target="_blank"
+           rel="noopener noreferrer">
+
             Play Brain Teaser Quest
+
         </a>
 
     </section>
