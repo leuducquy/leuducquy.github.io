@@ -82,6 +82,28 @@
         .download:hover {
             background: #28513d;
         }
+        .app-store-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin: 20px 0;
+        }
+
+        .app-store-container img {
+        display: block;
+        width: 200px;
+        height: auto;
+        }
+        /* Apple App Store Badge */
+
+        .app-store-badge {
+            display: block;
+            width: 156px;
+            max-width: 90%;
+            height: auto;
+            object-fit: contain;
+        }
 
         .features {
             display: grid;
@@ -135,11 +157,13 @@
             Challenge yourself, sharpen your mind and enjoy
             a classic board game on your iPhone and iPad.
         </p>
-
-        <a class="download"
-           href="https://apps.apple.com/us/app/chinese-chess-co-tuong/id6840540017">
-            Download on the App Store
-        </a>
+         <div class="app-store-container">
+         <a href="https://apps.apple.com/us/app/chinese-chess-co-tuong/id6840540017">
+           <img  src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
+             alt="Download on the App Store">
+         </a>
+       </div>
+        
 
         <p>Free to download · iPhone &amp; iPad</p>
 
