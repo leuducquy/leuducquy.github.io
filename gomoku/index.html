@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gomoku Pro – Five Stones</title>
+    <meta name="description" content="Practice Gomoku against AI, challenge a friend in two-player mode, and enjoy the classic five-in-a-row strategy game.">
+
+    <!-- Open Graph – Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gomoku Pro – Five Stones">
+    <meta property="og:description" content="Think ahead. Connect five. Train with AI or challenge a friend in Gomoku Pro.">
+    <meta property="og:url" content="https://leuducquy.github.io/gomoku/">
+    <meta property="og:image" content="https://leuducquy.github.io/gomoku/thumbnail.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="600">
+    <meta property="og:image:alt" content="Gomoku Pro game menu with green hills and two game modes">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gomoku Pro – Five Stones">
+    <meta name="twitter:description" content="A timeless five-in-a-row challenge. Train with AI or play with a friend.">
+    <meta name="twitter:image" content="https://leuducquy.github.io/gomoku/thumbnail.jpg">
+
+    <!-- Add Apple Smart App Banner once the numeric App Store ID is available:
+    <meta name="apple-itunes-app" content="app-id=YOUR_APP_ID">
+    -->
+    <link rel="canonical" href="https://leuducquy.github.io/gomoku/">
+    <meta name="theme-color" content="#faf6ed">
+
+    <style>
+        * { box-sizing: border-box; }
+        :root {
+            --paper: #faf6ed;
+            --ink: #263d30;
+            --muted: #627064;
+            --green: #234b35;
+            --line: #e1e3d9;
+        }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.6;
+        }
+        .container { max-width: 960px; margin: auto; padding: 0 24px; }
+        a { color: var(--green); text-underline-offset: 3px; }
+        a:focus-visible { outline: 3px solid #b58031; outline-offset: 4px; }
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 22px 0;
+            gap: 12px;
+        }
+        .brand { font-weight: 750; text-decoration: none; color: var(--ink); }
+        .support-link { font-weight: 600; }
+        .hero { text-align: center; padding-bottom: 34px; }
+        .hero-image {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 2 / 1;
+            display: block;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 1px solid #e9e2d2;
+        }
+        h1 {
+            font-size: clamp(34px, 5vw, 50px);
+            letter-spacing: -0.04em;
+            line-height: 1.15;
+            margin: 30px 0 8px;
+        }
+        h2 { line-height: 1.25; font-size: clamp(24px, 4vw, 32px); }
+        .subtitle { font-size: 20px; color: var(--green); font-weight: 600; margin: 8px 0; }
+        .intro { max-width: 640px; margin: 15px auto; color: var(--muted); font-size: 17px; }
+        .release-status {
+            display: inline-block;
+            font-size: 16px;
+            font-weight: 700;
+            background: #e4ebdc;
+            color: var(--green);
+            padding: 12px 24px;
+            border: 1px solid #d6e1cb;
+            border-radius: 12px;
+            margin: 14px 0 0;
+        }
+        .platform { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
+        .app-store-container { display: flex; justify-content: center; align-items: center; margin: 20px 0; }
+        .app-store-container img { display: block; width: 200px; max-width: 100%; height: auto; }
+        .section { padding: 26px 0; }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+            gap: 16px;
+        }
+        .feature {
+            background: #fffdf8;
+            border: 1px solid var(--line);
+            padding: 24px;
+            border-radius: 16px;
+        }
+        .feature h3 { margin: 0 0 8px; font-size: 18px; }
+        .feature p { color: var(--muted); margin: 0; }
+        .how-to-play {
+            background: #e7eddf;
+            border: 1px solid #d4dfcb;
+            border-radius: 20px;
+            padding: 28px;
+        }
+        .how-to-play h2 { margin: 0 0 10px; }
+        .how-to-play ol { padding-left: 24px; margin-bottom: 0; }
+        .how-to-play li { margin: 5px 0; }
+        .cta { text-align: center; padding: 36px 0 44px; }
+        .cta h2 { margin-bottom: 8px; }
+        .cta p { color: var(--muted); }
+        .button {
+            display: inline-block;
+            background: var(--green);
+            color: white;
+            padding: 13px 25px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 650;
+            margin-top: 8px;
+        }
+        .button:hover { background: #376449; }
+        footer {
+            text-align: center;
+            border-top: 1px solid var(--line);
+            padding: 25px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+        footer a { display: inline-block; margin: 0 8px; }
+        @media (max-width: 520px) {
+            .container { padding: 0 18px; }
+            nav { padding: 18px 0; }
+            .hero-image { border-radius: 14px; }
+            .feature, .how-to-play { padding: 20px; }
+            .hero { padding-bottom: 18px; }
+        }
+    </style>
+</head>
+<body>
+<header class="container">
+    <nav aria-label="Main navigation">
+        <a class="brand" href="/gomoku/">Gomoku Pro</a>
+        <a class="support-link" href="/gomoku/support/">Support</a>
+    </nav>
+</header>
+<main class="container">
+    <section class="hero">
+        <img class="hero-image" src="thumbnail.jpg" width="1200" height="600"
+             alt="Gomoku game menu with Training with AI and Play Two Players">
+        <h1>Gomoku Pro – Five Stones</h1>
+        <p class="subtitle">Think. Connect. Win.</p>
+        <p class="intro">
+            Discover the timeless strategy of Gomoku. Train against AI, challenge a friend,
+            and see if you can connect five before your opponent.
+        </p>
+
+        <!-- Replace this release status after the app is published. -->
+        <p class="release-status">Coming Soon to the App Store</p>
+        <p class="platform">Designed for iPhone and iPad</p>
+
+        <!-- Future App Store download badge:
+        <div class="app-store-container">
+            <a href="https://apps.apple.com/app/idYOUR_APP_ID">
+                <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
+                     alt="Download on the App Store">
+            </a>
+        </div>
+        -->
+    </section>
+
+    <section class="section">
+        <h2>Game Features</h2>
+        <div class="features">
+            <article class="feature">
+                <h3>Training with AI</h3>
+                <p>Practice against a computer opponent, sharpen your tactics and build your confidence.</p>
+            </article>
+            <article class="feature">
+                <h3>Play Two Players</h3>
+                <p>Challenge a friend in a head-to-head match and take turns planning your next move.</p>
+            </article>
+            <article class="feature">
+                <h3>Classic Five-in-a-Row</h3>
+                <p>Connect five in a horizontal, vertical or diagonal line to win.</p>
+            </article>
+            <article class="feature">
+                <h3>Relaxing Design</h3>
+                <p>Enjoy a clean, calm game environment that helps you focus on your strategy.</p>
+            </article>
+            <article class="feature">
+                <h3>Simple to Learn</h3>
+                <p>Easy-to-understand rules and rewarding strategic challenges for beginners and experienced players.</p>
+            </article>
+            <article class="feature">
+                <h3>Sharpen Your Thinking</h3>
+                <p>Anticipate your opponent's moves, build winning patterns and improve your game.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="how-to-play">
+        <h2>How to Play Gomoku</h2>
+        <ol>
+            <li>Choose Training with AI or Play Two Players.</li>
+            <li>Take turns placing your marks on empty positions.</li>
+            <li>Try to create a line of five consecutive marks.</li>
+            <li>Block your opponent before they complete their own line.</li>
+        </ol>
+    </section>
+
+    <section class="cta">
+        <h2>Can You Connect Five?</h2>
+        <p>One simple rule. Endless possibilities.</p>
+        <a class="button" href="/gomoku/support/">Get Support</a>
+    </section>
+</main>
+<footer>
+    <p><a href="/gomoku/">Home</a> · <a href="/gomoku/support/">Support</a></p>
+    © 2026 Gomoku Pro – Five Stones. All rights reserved.
+</footer>
+</body>
+</html>
