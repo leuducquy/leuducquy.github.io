@@ -16,21 +16,21 @@
     <url>
         <loc>https://leuducquy.github.io/chinese-chess/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://leuducquy.github.io/chinese-chess/" />
-        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://leuducquy.github.io/chinese-chess/zh-tw/" />
+        <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://leuducquy.github.io/chinese-chess/zh-hant/" />
         <xhtml:link rel="alternate" hreflang="ja" href="https://leuducquy.github.io/chinese-chess/ja/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://leuducquy.github.io/chinese-chess/" />
     </url>
     <url>
-        <loc>https://leuducquy.github.io/chinese-chess/zh-tw/</loc>
+        <loc>https://leuducquy.github.io/chinese-chess/zh-hant/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://leuducquy.github.io/chinese-chess/" />
-        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://leuducquy.github.io/chinese-chess/zh-tw/" />
+        <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://leuducquy.github.io/chinese-chess/zh-hant/" />
         <xhtml:link rel="alternate" hreflang="ja" href="https://leuducquy.github.io/chinese-chess/ja/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://leuducquy.github.io/chinese-chess/" />
     </url>
     <url>
         <loc>https://leuducquy.github.io/chinese-chess/ja/</loc>
         <xhtml:link rel="alternate" hreflang="en" href="https://leuducquy.github.io/chinese-chess/" />
-        <xhtml:link rel="alternate" hreflang="zh-TW" href="https://leuducquy.github.io/chinese-chess/zh-tw/" />
+        <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://leuducquy.github.io/chinese-chess/zh-hant/" />
         <xhtml:link rel="alternate" hreflang="ja" href="https://leuducquy.github.io/chinese-chess/ja/" />
         <xhtml:link rel="alternate" hreflang="x-default" href="https://leuducquy.github.io/chinese-chess/" />
     </url>
