@@ -11,6 +11,9 @@
 
     <!-- Open Graph - Facebook -->
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="zh_TW">
+    <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:title" content="Chinese Chess - Xiangqi">
     <meta property="og:description" content="Challenge yourself with 10 AI difficulty levels. Play, learn and master Xiangqi.">
     <meta property="og:url" content="https://leuducquy.github.io/chinese-chess/">
@@ -26,119 +29,23 @@
     <meta name="apple-itunes-app" content="app-id=6840540017">
 
     <link rel="canonical" href="https://leuducquy.github.io/chinese-chess/">
+    <link rel="alternate" hreflang="en" href="https://leuducquy.github.io/chinese-chess/">
+    <link rel="alternate" hreflang="zh-TW" href="https://leuducquy.github.io/chinese-chess/zh-tw/">
+    <link rel="alternate" hreflang="ja" href="https://leuducquy.github.io/chinese-chess/ja/">
+    <link rel="alternate" hreflang="x-default" href="https://leuducquy.github.io/chinese-chess/">
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
-            background: #faf6ed;
-            color: #263d30;
-            line-height: 1.6;
-        }
-
-        .container {
-            max-width: 960px;
-            margin: auto;
-            padding: 24px;
-        }
-
-        .hero {
-            text-align: center;
-            padding-bottom: 40px;
-        }
-
-        .hero-image {
-            width: 100%;
-            border-radius: 20px;
-            display: block;
-        }
-
-        h1 {
-            font-size: clamp(30px, 5vw, 48px);
-            margin-bottom: 8px;
-        }
-
-        .subtitle {
-            font-size: 19px;
-            color: #647067;
-        }
-
-        .download {
-            display: inline-block;
-            background: #172e24;
-            color: white;
-            padding: 16px 30px;
-            border-radius: 12px;
-            text-decoration: none;
-            font-size: 18px;
-            font-weight: 600;
-            margin: 20px 0;
-        }
-
-        .download:hover {
-            background: #28513d;
-        }
-        .app-store-container {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        margin: 20px 0;
-        }
-
-        .app-store-container img {
-        display: block;
-        width: 200px;
-        height: auto;
-        }
-        /* Apple App Store Badge */
-
-        .app-store-badge {
-            display: block;
-            width: 156px;
-            max-width: 90%;
-            height: auto;
-            object-fit: contain;
-        }
-
-        .features {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 16px;
-        }
-
-        .feature {
-            background: white;
-            border: 1px solid #e5e5dc;
-            padding: 24px;
-            border-radius: 16px;
-        }
-
-        .feature h3 {
-            margin-top: 0;
-        }
-
-        .cta {
-            text-align: center;
-            padding: 40px 0;
-        }
-
-        footer {
-            text-align: center;
-            padding: 24px;
-            font-size: 14px;
-            color: #68756c;
-        }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
 <main class="container">
+
+    <nav class="language-selector" aria-label="Website language">
+        <a href="./" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a>
+        <a href="ja/" lang="ja" hreflang="ja">日本語</a>
+    </nav>
 
     <section class="hero">
 
