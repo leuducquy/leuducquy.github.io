@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, follow">
+    <title>Chinese Chess - Xiangqi</title>
+    <meta name="description" content="Play Chinese Chess with 10 AI difficulty levels, Bluetooth multiplayer and classic Xiangqi gameplay on iPhone and iPad.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chinese Chess - Xiangqi">
+    <meta property="og:description" content="Play Chinese Chess with 10 AI difficulty levels, Bluetooth multiplayer and classic Xiangqi gameplay on iPhone and iPad.">
+    <meta property="og:url" content="https://leuducquy.github.io/chinese-chess/download/">
+    <meta property="og:image" content="https://leuducquy.github.io/chinese-chess/thumbnail.jpg">
+    <meta property="og:image:width" content="720">
+    <meta property="og:image:height" content="405">
+    <meta property="og:image:alt" content="Chinese Chess - Classic Xiangqi board game">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Chinese Chess - Xiangqi">
+    <meta name="twitter:description" content="Play Chinese Chess with 10 AI difficulty levels, Bluetooth multiplayer and classic Xiangqi gameplay on iPhone and iPad.">
+    <meta name="twitter:image" content="https://leuducquy.github.io/chinese-chess/thumbnail.jpg">
+    <meta name="twitter:image:alt" content="Chinese Chess - Classic Xiangqi board game">
+    <style>
+        body {
+            margin: 0;
+            background: #faf6ed;
+            color: #263d30;
+            font: 16px/1.6 -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        main {
+            max-width: 720px;
+            margin: auto;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .thumbnail {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+        }
+
+        h1 { font-size: clamp(30px, 5vw, 48px); }
+
+        .actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .actions a {
+            border-radius: 12px;
+            padding: 12px 20px;
+            background: #172e24;
+            color: white;
+            font-weight: 600;
+        }
+
+        .app-store-qr { display: none; }
+
+        @media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+            .app-store-qr { display: block; margin: 20px 0 0; }
+            .app-store-qr img { display: block; margin: 0 auto 8px; background: #fff; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <img class="thumbnail" src="https://leuducquy.github.io/chinese-chess/thumbnail.jpg" width="720" height="405" alt="Chinese Chess - Classic Xiangqi board game">
+        <h1>Chinese Chess - Xiangqi</h1>
+        <p>Play Chinese Chess with 10 AI difficulty levels, Bluetooth multiplayer and classic Xiangqi gameplay on iPhone and iPad.</p>
+        <div class="actions">
+            <a id="app-store" href="https://apps.apple.com/app/id6840540017">Download on the App Store</a>
+            <a id="product-website" href="https://leuducquy.github.io/chinese-chess/">Visit Product Website</a>
+        </div>
+        <figure class="app-store-qr">
+            <img src="../qr-appstore.svg" width="140" height="140" alt="App Store QR code for Chinese Chess - Xiangqi">
+            <figcaption>Scan to download on your iPhone or iPad</figcaption>
+        </figure>
+    </main>
+
+    <script>
+        (() => {
+            const appleMobile = /iPhone|iPad/i.test(navigator.userAgent);
+            const desktopIPad = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+            const target = document.getElementById(appleMobile || desktopIPad ? 'app-store' : 'product-website');
+
+            const pagePath = (url) => url.origin + url.pathname.replace(/\/index\.html$|\/$/, '');
+            if (pagePath(new URL(target.href)) !== pagePath(window.location)) {
+                window.location.replace(target.href);
+            }
+        })();
+    </script>
+</body>
+</html>

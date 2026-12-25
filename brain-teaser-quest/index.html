@@ -127,6 +127,13 @@
         height: auto;
         }
 
+        .app-store-qr { display: none; }
+
+        @media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+            .app-store-qr { display: block; margin: 0 0 16px; }
+            .app-store-qr img { display: block; margin: 0 auto 8px; background: #fff; }
+        }
+
         /* Apple App Store Badge */
 
         .app-store-badge {
@@ -240,6 +247,11 @@
              alt="Download on the App Store">
          </a>
        </div>
+
+        <figure class="app-store-qr">
+            <img src="qr-appstore.svg" width="140" height="140" alt="App Store QR code for Brain Teaser Quest">
+            <figcaption>Scan to download on your iPhone or iPad</figcaption>
+        </figure>
 
         <p>Free to download · iPhone &amp; iPad</p>
 

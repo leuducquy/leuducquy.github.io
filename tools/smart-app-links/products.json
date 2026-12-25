@@ -1,0 +1,32 @@
+{
+  "chinese-chess": {
+    "appName": "Chinese Chess - Xiangqi",
+    "appDescription": "Play Chinese Chess with 10 AI difficulty levels, Bluetooth multiplayer and classic Xiangqi gameplay on iPhone and iPad.",
+    "appStoreURL": "https://apps.apple.com/app/id6840540017",
+    "landingPageURL": "https://leuducquy.github.io/chinese-chess/",
+    "marketingURL": "https://leuducquy.github.io/chinese-chess/download/",
+    "thumbnailURL": "https://leuducquy.github.io/chinese-chess/thumbnail.jpg",
+    "thumbnailWidth": 720,
+    "thumbnailHeight": 405,
+    "thumbnailAlt": "Chinese Chess - Classic Xiangqi board game",
+    "qrCodePath": "../qr-appstore.svg",
+    "backgroundColor": "#faf6ed",
+    "textColor": "#263d30",
+    "buttonColor": "#172e24"
+  },
+  "brain-teaser-quest": {
+    "appName": "Brain Teaser Quest",
+    "appDescription": "Relax your mind with Brain Teaser Quest. Enjoy classic sliding number puzzles, challenge yourself and improve your problem-solving skills.",
+    "appStoreURL": "https://apps.apple.com/app/id6689494597",
+    "landingPageURL": "https://leuducquy.github.io/brain-teaser-quest/",
+    "marketingURL": "https://leuducquy.github.io/brain-teaser-quest/download/",
+    "thumbnailURL": "https://leuducquy.github.io/brain-teaser-quest/thumbnail.jpg",
+    "thumbnailWidth": 720,
+    "thumbnailHeight": 405,
+    "thumbnailAlt": "Brain Teaser Quest sliding number puzzle",
+    "qrCodePath": "../qr-appstore.svg",
+    "backgroundColor": "#f0f7ff",
+    "textColor": "#183153",
+    "buttonColor": "#172b4d"
+  }
+}

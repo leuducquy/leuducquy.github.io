@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, follow">
+    <title>$appName</title>
+    <meta name="description" content="$appDescription">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="$appName">
+    <meta property="og:description" content="$appDescription">
+    <meta property="og:url" content="$marketingURL">
+    <meta property="og:image" content="$thumbnailURL">
+    <meta property="og:image:width" content="$thumbnailWidth">
+    <meta property="og:image:height" content="$thumbnailHeight">
+    <meta property="og:image:alt" content="$thumbnailAlt">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="$appName">
+    <meta name="twitter:description" content="$appDescription">
+    <meta name="twitter:image" content="$thumbnailURL">
+    <meta name="twitter:image:alt" content="$thumbnailAlt">
+    <style>
+        body {
+            margin: 0;
+            background: $backgroundColor;
+            color: $textColor;
+            font: 16px/1.6 -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+
+        main {
+            max-width: 720px;
+            margin: auto;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .thumbnail {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+        }
+
+        h1 { font-size: clamp(30px, 5vw, 48px); }
+
+        .actions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .actions a {
+            border-radius: 12px;
+            padding: 12px 20px;
+            background: $buttonColor;
+            color: white;
+            font-weight: 600;
+        }
+
+        .app-store-qr { display: none; }
+
+        @media (min-width: 768px) and (hover: hover) and (pointer: fine) {
+            .app-store-qr { display: block; margin: 20px 0 0; }
+            .app-store-qr img { display: block; margin: 0 auto 8px; background: #fff; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <img class="thumbnail" src="$thumbnailURL" width="$thumbnailWidth" height="$thumbnailHeight" alt="$thumbnailAlt">
+        <h1>$appName</h1>
+        <p>$appDescription</p>
+        <div class="actions">
+            <a id="app-store" href="$appStoreURL">Download on the App Store</a>
+            <a id="product-website" href="$landingPageURL">Visit Product Website</a>
+        </div>
+        <figure class="app-store-qr">
+            <img src="$qrCodePath" width="140" height="140" alt="App Store QR code for $appName">
+            <figcaption>Scan to download on your iPhone or iPad</figcaption>
+        </figure>
+    </main>
+
+    <script>
+        (() => {
+            const appleMobile = /iPhone|iPad/i.test(navigator.userAgent);
+            const desktopIPad = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+            const target = document.getElementById(appleMobile || desktopIPad ? 'app-store' : 'product-website');
+
+            const pagePath = (url) => url.origin + url.pathname.replace(/\/index\.html$$|\/$$/, '');
+            if (pagePath(new URL(target.href)) !== pagePath(window.location)) {
+                window.location.replace(target.href);
+            }
+        })();
+    </script>
+</body>
+</html>
