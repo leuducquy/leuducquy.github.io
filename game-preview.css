@@ -1,0 +1,57 @@
+.game-preview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(12px, 3vw, 32px);
+    text-align: start;
+}
+
+.game-preview h1,
+.game-preview h2 {
+    margin: 0;
+    line-height: 1.12;
+}
+
+.game-preview p {
+    margin: 10px 0;
+}
+
+.game-preview .app-store-container {
+    justify-content: flex-start;
+    margin: 16px 0;
+}
+
+.game-preview .app-store-container img {
+    width: 164px;
+    max-width: 100%;
+}
+
+.game-preview .app-store-container a {
+    max-width: 100%;
+}
+
+.game-screenshot {
+    display: block;
+    width: clamp(96px, 28vw, 216px);
+    height: auto;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgb(0 0 0 / 14%);
+}
+
+.game-preview + .app-store-qr {
+    margin-top: 24px;
+}
+
+@media (max-width: 480px) {
+    .game-preview h1 {
+        font-size: clamp(23px, 7vw, 32px);
+    }
+
+    .game-preview .subtitle {
+        font-size: 16px;
+    }
+
+    .game-preview p {
+        line-height: 1.4;
+    }
+}

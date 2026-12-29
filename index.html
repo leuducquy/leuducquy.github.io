@@ -1,21 +1,103 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Le Duc Quy | Independent Developer</title>
-  <meta name="description" content="Le Duc Quy is an independent iOS and mobile app developer behind Chinese Chess – Xiangqi for iPhone and iPad.">
+  <meta name="description" content="Discover Brain Teaser Quest and Chinese Chess – Xiangqi, two games for iPhone and iPad by independent developer Le Duc Quy.">
   <link rel="canonical" href="https://leuducquy.github.io/">
+  <link rel="stylesheet" href="game-preview.css">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #f7f6f2;
+      color: #202b2a;
+      font: 16px/1.5 system-ui, sans-serif;
+    }
+
+    main {
+      max-width: 1120px;
+      margin: auto;
+      padding: clamp(16px, 4vw, 48px);
+    }
+
+    header { margin-bottom: 20px; }
+    header h1 { margin: 0; font-size: clamp(26px, 5vw, 40px); }
+    header p { margin: 0; color: #4d5c59; }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .game-preview {
+      padding: clamp(12px, 2.5vw, 24px);
+      border: 1px solid #d4dfda;
+      border-radius: 20px;
+      background: #edf5ef;
+    }
+
+    .puzzle {
+      border-color: #d3dfed;
+      background: #edf4fc;
+    }
+
+    .game-preview h2 { font-size: clamp(19px, 3vw, 30px); }
+    .game-screenshot { width: clamp(88px, 24vw, 156px); }
+
+    .store-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: #172b28;
+      color: white;
+      font-size: 14px;
+      font-weight: 650;
+      text-decoration: none;
+    }
+
+    .store-link:hover { background: #31564f; }
+    .details { display: block; margin-top: 8px; color: inherit; font-size: 14px; }
+
+    @media (max-width: 760px) {
+      .games { grid-template-columns: 1fr; }
+      .game-screenshot { width: clamp(88px, 24vw, 110px); }
+    }
+  </style>
 </head>
 <body>
-  <h1>Le Duc Quy</h1>
-  <p>Independent iOS and Mobile App Developer.</p>
-  <h2>My Apps</h2>
-  <h3>Chinese Chess - Xiangqi</h3>
-  <p>Enjoy the classic Chinese Chess experience on iPhone and iPad.</p>
-  <a href="https://apps.apple.com/us/app/chinese-chess-co-tuong/id6840540017">
-    Download on the App Store
-  </a>
+  <main>
+    <header>
+      <h1>Le Duc Quy</h1>
+      <p>Independent iOS developer</p>
+    </header>
+
+    <div class="games">
+      <article class="game-preview">
+        <div>
+          <h2>Chinese Chess – Xiangqi</h2>
+          <p>Play classic Chinese chess against AI or a friend.</p>
+          <a class="store-link" href="https://apps.apple.com/us/app/chinese-chess-co-tuong/id6840540017" aria-label="Download Chinese Chess on the App Store">Download on the App Store</a>
+          <a class="details" href="chinese-chess/" aria-label="About Chinese Chess">About the game</a>
+        </div>
+        <img class="game-screenshot" src="chinese-chess/gameplay.webp" width="600" height="1304" alt="An Xiangqi match with red and black pieces on the board">
+      </article>
+
+      <article class="game-preview puzzle">
+        <div>
+          <h2>Brain Teaser Quest</h2>
+          <p>Slide the numbered tiles into order to solve the puzzle.</p>
+          <a class="store-link" href="https://apps.apple.com/app/id6689494597" aria-label="Download Brain Teaser Quest on the App Store">Download on the App Store</a>
+          <a class="details" href="brain-teaser-quest/" aria-label="About Brain Teaser Quest">About the game</a>
+        </div>
+        <img class="game-screenshot" src="brain-teaser-quest/gameplay.webp" width="600" height="1304" alt="A 3 by 3 sliding puzzle with gold numbered tiles">
+      </article>
+    </div>
+  </main>
 </body>
 </html>
