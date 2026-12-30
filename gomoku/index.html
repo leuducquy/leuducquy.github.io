@@ -154,7 +154,7 @@
         <p class="platform">Designed for iPhone and iPad</p>
 
         <div class="app-store-container">
-            <a href="https://apps.apple.com/us/app/gomoku-pro-five-stones/id6847957791">
+            <a id="app-store" href="https://apps.apple.com/us/app/gomoku-pro-five-stones/id6847957791">
                 <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83"
                      alt="Download on the App Store">
             </a>
@@ -211,5 +211,15 @@
     <p><a href="/gomoku/">Home</a> · <a href="/gomoku/support/">Support</a></p>
     © 2026 Gomoku Pro – Five Stones. All rights reserved.
 </footer>
+<script>
+    (() => {
+        const appleMobile = /iPhone|iPad/i.test(navigator.userAgent);
+        const desktopIPad = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+
+        if (appleMobile || desktopIPad) {
+            window.location.replace(document.getElementById('app-store').href);
+        }
+    })();
+</script>
 </body>
 </html>
